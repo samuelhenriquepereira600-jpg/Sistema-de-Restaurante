@@ -1,0 +1,198 @@
+*{
+    box-sizing:border-box;
+}
+html, body{
+    width:100%;
+    height:100%;
+    padding:0;
+    margin:0;
+}
+body{
+    background-image:url(FundoLogin.jpg);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height: 100vh;
+}
+
+.pagina1{
+    border-radius:8px;
+    background-color:rgba(0, 0, 0, 0.6);
+    flex-direction:column;
+    display:flex;
+    width:650px;
+    height:450px;
+    align-items:center;
+    justify-content:center;
+}
+input{
+    justify-self:center;
+    width: min(100%, 320px);
+    max-width: 100%;
+    height:30px;
+    transition: transform 0.3s ease;
+    border-radius:10px;
+    background-color: rgba(65, 64, 64, 0.667);
+    border: 1px solid rgb(116, 116, 116);
+    text-align: center;
+    color: white;
+}
+input:hover{
+    transform:scale(1.03);
+}
+input::placeholder{
+    color: white;
+    text-align:center;
+    font-size:12px;
+}
+button[onclick="window.print()"]{
+    position: relative;
+    top: 310px;
+    justify-self:center;
+    width:250px;
+    height:30px;
+    transition: transform 0.3s ease;
+    border-radius:10px;
+    background-color: rgba(65, 64, 64, 0.667);
+    border: 1px solid rgb(116, 116, 116);
+    text-align: center;
+    color: white;
+}
+button[onclick="window.print()"]:hover{
+    transform:scale(1.03);
+    background-color: rgb(53, 182, 42);
+}
+button[onclick="window.print()"]::placeholder{
+    color: white;
+    text-align:center;
+    font-size:12px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px; /*Insere um espaçamento*/
+}
+h1{
+    margin:0;
+    color:white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    position: relative;
+    left: 45px;
+    top: 160px;
+}
+
+#ca{
+    background-color: transparent;
+    border: solid 2px gray;
+    padding: 10px 300px 50px;
+    border-radius: 10px;
+    position: relative;
+    bottom: 200px;
+}
+
+h3{
+    margin:0;
+    color:white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#nmgarcom, #data, #hora{
+    position: relative;
+    right: 150px;
+    top: 120px; 
+}
+#nmesa, #pedido, #porcao{
+    position: relative;
+    left: 150px;
+    bottom: 15px;
+}
+#name{
+    position: relative;
+    bottom: 27px;
+    right: 190px;
+    top: 69px;
+}
+#date{
+    position: relative;
+    bottom: 27px;
+    right: 223px;
+    top: 69px;
+}
+#hour{
+    position: relative;
+    bottom: 70px;
+    top: 26px;
+}
+#table{
+    position: relative;
+    bottom: 70px;
+    right: 4px;
+    top: 26px;
+}
+#order{
+    position: relative;
+    left: 180px;
+    bottom: 115px;
+    top: -17px;
+}
+#portion{
+    position: relative;
+    left: 130px;
+    bottom: 115px;
+    top: -17px;
+}
+
+#ce{
+    background-color: transparent;
+    border: solid 2px gray;
+    padding: 10px 300px 50px;
+    border-radius: 10px;
+    position: relative;
+    bottom: 182px;
+}
+
+h3{
+    margin:0;
+    color:white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#name2{
+    position: relative;
+    bottom: 27px;
+    right: 190px;
+    top: 20px;
+}
+#date2{
+    position: relative;
+    bottom: 27px;
+    right: 223px;
+    top: 20px;
+}
+#hour2{
+    position: relative;
+    bottom: 70px;
+    top: -23px;
+}
+#table2{
+    position: relative;
+    bottom: 70px;
+    right: 4px;
+    top: -23px;
+}
+#order2{
+    position: relative;
+    left: 180px;
+    bottom: 115px;
+    top: -65px;
+}
+#portion2{
+    position: relative;
+    left: 130px;
+    bottom: 115px;
+    top: -65px;
+}
+
+@media (max-width: 700px) {}

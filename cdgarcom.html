@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Garçom - Ratatouille Restaurant</title>
+    <link rel="stylesheet" href="cadgarcom.css">
+</head>
+<body>
+    <div class="pagina1">
+            <form method="post" action="CadGarcom.php" autocomplete="off">
+                <h1>Cadastrar Garçom</h1>
+                <input type="text" id="nomecompleto" name="nomecompleto" placeholder="Nome Completo" required>
+                <input type="date" id="datanascimento" name="datanascimento" required>
+                <input type="text" id="endereco" name="endereco" placeholder="Endereço" required>
+                <input type="tel" id= "telefone" name="telefone" placeholder="0000000000" required>
+                <input type="cpf" id="cpf" name="cpf" placeholder="CPF" required>
+                <select class="gescolaridade" name="geadscolaridade" required>
+                    <option value="" selected disabled>Grau de Escolaridade</option>
+                    <option id="efi" value="1">Ensino Fundamental Incompleto</option>
+                    <option id="efc" value="2">Ensino Fundamental Completo</option>
+                    <option id="emi" value="3">Ensino Médio Incompleto </option>
+                    <option id="emc" value="3">Ensino Médio Completo  </option>
+                    <option id="esi" value="4">Ensino Superior Incompleto</option>           
+                    <option id="esc" value="4">Ensino Superior Completo</option>
+                </select>
+                <input type="submit" id="enviar" name="enviar" value="Salvar">
+            </form>
+    </div>
+</body>
+</html>

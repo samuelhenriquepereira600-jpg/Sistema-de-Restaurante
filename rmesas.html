@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relatório de Mesas</title>
+  <link rel="stylesheet" href="stylermesas.css">
+</head>
+<body>
+  <div class="container">
+    <div class="pagina">
+      <h1>Relatório de Mesas</h1>
+
+      <form action="rMesas.php" method="post" class="form-relatorio">
+        <label>Data Inicial
+          <input type="date" name="data_inicio">
+        </label>
+
+        <label>Data Final
+          <input type="date" name="data_fim">
+        </label>
+
+        <div class="actions">
+          <button type="submit" name="acao" value="gerar" class="btn btn-calcular">Gerar Relatório</button>
+          <button type="submit" name="acao" value="imprimir" class="btn btn-imprimir">Imprimir Relatório</button>
+          <a class="v" href="gerente.html">Voltar</a>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

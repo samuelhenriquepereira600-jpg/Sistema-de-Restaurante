@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo de Comissões - Ratatouille Restaurant</title>
+    <link rel="stylesheet" href="calcomissao.css">
+</head>
+<body>
+    <div class="container">
+        <div class="pagina-principal">
+            <h1>Cálculo de Comissões dos Garçons</h1>
+
+            <div class="formulario-container">
+                <form method="POST" action="calComissao.php" auto-complete="off">
+                    
+                    <div class="secao-selecao">
+                        <div class="campo-grupo">
+                            <label for="mes">Mês Base:</label>
+                            <input type="month" id="mes" name="mes" value="2026-06" required>
+                        </div>
+
+                        <div class="campo-grupo">
+                            <label for="tipo_busca">Selecionar:</label>
+                            <div class="radio-grupo">
+                                <input type="radio" id="todos" name="tipo_busca" value="todos" checked>
+                                <label for="todos" class="label-radio">Todos os Garçons</label>
+                                
+                                <input type="radio" id="por_id" name="tipo_busca" value="id">
+                                <label for="por_id" class="label-radio">Por ID</label>
+                                
+                                <input type="radio" id="por_nome" name="tipo_busca" value="nome">
+                                <label for="por_nome" class="label-radio">Por Nome</label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="campo-id" class="campo-grupo">
+                        <label for="id_garcom">ID do Garçom:</label>
+                        <select id="id_garcom" name="id_garcom">
+                            <option value="">Selecione um ID</option>
+                            <option value="1">1 - Taki Tachibana</option>
+                            <option value="2">2 - Jubileu</option>
+                            <option value="3">3 - Cristiano Ronaldo</option>
+                            <option value="4">4 - Lionel Messi</option>
+                        </select>
+                    </div>
+
+                    <div id="campo-nome" class="campo-grupo">
+                        <label for="nome_garcom">Nome do Garçom:</label>
+                        <input type="text" id="nome_garcom" name="nome_garcom" placeholder="Digite o nome do garçom">
+                    </div>
+
+                    <div class="botoes-acao">
+                        <button type="submit" name="acao" value="calcular" class="btn btn-calcular">
+                            Gerar Comissões
+                        </button>
+                        <button type="submit" name="acao" value="salvar" class="btn btn-salvar">
+                            Salvar Histórico
+                        </button>
+                        <button type="submit" name="acao" value="imprimir" class="btn btn-imprimir">
+                            Imprimir Relatório
+                        </button>
+                    </div>
+
+                </form>
+            </div>
+
+            <div class="botoes-navegacao">
+                <a href="gerente.html" class="btn btn-voltar" style="text-decoration: none; display: inline-block;">
+                    Voltar
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Gerente - Ratatouille Restaurant</title>
+    <link rel="stylesheet" href="cadgerente.css">
+</head>
+<body>
+    <div class="pagina1">
+            <form method="post" action="CadGerente.php" autocomplete="off">
+                <h1>Cadastrar Gerente</h1>
+                <input type="text" id="nomecompleto" name="nomecompleto" placeholder="Nome Completo" required>
+                <input type="date" id="datanascimento" name="datanascimento" required>
+                <input type="text" id="endereco" name="endereco" placeholder="Endereço" required>
+                <input type="tel" id="telefone" name="telefone" placeholder="0000000000" required>
+                <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+                <input type="text" id="rg" name="rg" placeholder="RG" required>
+                <input type="cpf" id="cpf" name="cpf" placeholder="CPF" required>
+                <input type="text" id="usuario" name="usuario" placeholder="Usuário" required>
+                <input type="password" id="senha" name="senha" placeholder="Senha" required>
+                <input type="password" id="cfsenha" name="cfsenha" placeholder="Confirmar Senha" required>
+                <input type="submit" id="enviar" name="enviar" value="Salvar">
+            </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,365 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    font-size: clamp(14px, 2vw, 18px);
+}
+
+html, body{
+    width: 100%;
+    min-height: 100vh;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-image: url(FundoLogin.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: clamp(1rem, 4vw, 2rem);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #f3f3f3;
+}
+
+.container{
+    width: 100%;
+    max-width: clamp(320px, 90vw, 960px);
+    max-height: 90vh;
+    padding: clamp(0.9rem, 2.5vw, 1.4rem);
+    border-radius: clamp(0.75rem, 2vw, 1rem);
+    background-color: rgba(8, 8, 8, 0.78);
+    box-shadow: 0 0 3vw rgba(0, 0, 0, 0.45);
+    overflow: auto;
+}
+
+.pagina-principal{
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1rem, 2vw, 1.25rem);
+}
+
+.pagina-principal h1{
+    margin: 0;
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    text-align: center;
+    color: #f8f8f8;
+    letter-spacing: 0.02em;
+}
+
+.formulario-container{
+    background: rgba(26, 26, 26, 0.78);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: clamp(0.75rem, 1.5vw, 0.9rem);
+    padding: clamp(1.1rem, 2vw, 1.4rem);
+    box-shadow: inset 0 0 0.75rem rgba(0, 0, 0, 0.15);
+}
+
+form{
+    display: grid;
+    gap: clamp(1rem, 2vw, 1.25rem);
+}
+
+.secao-selecao{
+    display: grid;
+    gap: clamp(1rem, 2vw, 1.25rem);
+}
+
+.campo-grupo{
+    display: grid;
+    gap: clamp(0.5rem, 1vw, 0.75rem);
+}
+
+.campo-grupo label{
+    font-size: clamp(0.95rem, 1.4vw, 1.05rem);
+    color: #ececec;
+}
+
+option{
+    justify-self:center;
+    width:250px;
+    height:30px;
+    border-radius:10px;
+    background-color: rgba(65, 64, 64, 0.667);
+    border: 1px solid rgb(116, 116, 116);
+    text-align: start;
+    color: white;
+}
+option::placeholder{
+    color: white;
+    text-align:start;
+    font-size:12px;
+}
+option{
+    border:0;
+    background-color:rgba(65, 64, 64, 0.937);
+}
+
+
+input[type="month"], input[type="text"], select{
+    width: 100%;
+    padding: clamp(0.85rem, 1.2vw, 1rem);
+    border-radius: clamp(0.65rem, 1vw, 0.75rem);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #f3f3f3;
+    font-size: clamp(0.95rem, 1.4vw, 1rem);
+    outline: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+input[type="text"]::placeholder{
+    color: rgba(243, 243, 243, 0.6);
+}
+
+input[type="month"]:focus, input[type="text"]:focus, select:focus{
+    border-color: rgba(53, 182, 42, 0.95);
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.radio-grupo{
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(0.75rem, 1.5vw, 1rem);
+}
+
+.radio-grupo input[type="radio"]{
+    accent-color: #35b62a;
+    width: auto;
+}
+
+.label-radio{
+    font-size: clamp(0.95rem, 1.3vw, 1rem);
+    color: #e3e3e3;
+    margin-right: clamp(1rem, 1.5vw, 1.2rem);
+}
+
+#campo-id, #campo-nome{
+    display: grid;
+}
+
+.botoes-acao{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(0.75rem, 1.5vw, 1rem);
+}
+
+.btn{
+    width: 100%;
+    border: none;
+    border-radius: clamp(0.75rem, 1.5vw, 0.9rem);
+    padding: clamp(0.85rem, 1.2vw, 1rem);
+    font-size: clamp(0.95rem, 1.2vw, 1rem);
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease, background-color 0.2s ease;
+}
+
+.btn:hover{
+    transform: translateY(-1px);
+    opacity: 0.95;
+}
+
+.btn-calcular{
+    background-color: rgba(53, 182, 42, 0.92);
+    color: #fff;
+}
+
+.btn-salvar{
+    background-color: rgba(56, 123, 255, 0.9);
+    color: #fff;
+}
+
+.btn-imprimir{
+    background-color: rgba(255, 166, 0, 0.92);
+    color: #fff;
+}
+
+.mensagem-info{
+    padding: clamp(0.95rem, 1.5vw, 1rem);
+    border-radius: clamp(0.75rem, 1vw, 0.8rem);
+    background-color: rgba(0, 0, 0, 0.42);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: #e9e9e9;
+    text-align: center;
+}
+
+.relatorio-container{
+    background: rgba(14, 14, 14, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: clamp(0.75rem, 1.5vw, 0.9rem);
+    padding: clamp(1rem, 2vw, 1.25rem);
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.25);
+}
+
+.relatorio-container h2{
+    margin: 0 0 clamp(0.75rem, 1.5vw, 1rem) 0;
+    font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+    color: #f9f9f9;
+}
+
+.resumo-info{
+    display: grid;
+    gap: clamp(0.5rem, 1vw, 0.75rem);
+    margin-bottom: clamp(1rem, 2vw, 1.25rem);
+}
+
+.resumo-info span{
+    color: #d5f7c1;
+    font-weight: 600;
+}
+
+.tabela-responsiva{
+    overflow-x: auto;
+}
+
+.tabela-comissoes{
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+}
+
+.tabela-comissoes th,
+.tabela-comissoes td{
+    padding: clamp(0.85rem, 1vw, 1rem);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    text-align: left;
+}
+
+.tabela-comissoes th{
+    background-color: rgba(40, 40, 40, 0.9);
+    color: #f0f0f0;
+    font-size: clamp(0.95rem, 1.2vw, 1rem);
+}
+
+.tabela-comissoes td{
+    background-color: rgba(255, 255, 255, 0.04);
+    color: #ebeaea;
+    font-size: clamp(0.9rem, 1.1vw, 0.95rem);
+}
+
+.tabela-comissoes tr:nth-child(even) td{
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.resumo-totais{
+    display: grid;
+    gap: clamp(0.65rem, 1vw, 0.85rem);
+    margin-top: clamp(1rem, 2vw, 1.25rem);
+}
+
+.item-total{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: clamp(0.75rem, 1vw, 0.85rem);
+    border-radius: clamp(0.7rem, 1vw, 0.8rem);
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #f1f1f1;
+    font-size: clamp(0.95rem, 1.2vw, 1rem);
+}
+
+.item-total label{
+    font-weight: 600;
+}
+
+.item-total .valor{
+    font-weight: 700;
+    color: #c0ff9b;
+}
+
+.botoes-navegacao{
+    display: flex;
+    justify-content: center;
+    margin-top: clamp(1rem, 2vw, 1.25rem);
+}
+
+.btn-voltar{
+    display: inline-block;
+    padding: clamp(0.8rem, 1.2vw, 0.95rem) clamp(1.2rem, 2vw, 1.4rem);
+    border-radius: clamp(0.75rem, 1.5vw, 0.9rem);
+    background-color: rgba(64, 64, 64, 0.92);
+    color: #fff;
+    text-decoration: none;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    transition: background-color 0.2s ease;
+}
+
+.btn-voltar:hover{
+    background-color: red;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .botoes-acao{
+        grid-template-columns: 1fr;
+    }
+
+    .tabela-comissoes{
+        min-width: 100%;
+    }
+}
+
+@media (max-width: 680px) {
+    body{
+        padding: clamp(0.75rem, 3vw, 1rem);
+    }
+
+    .container{
+        max-height: none;
+        overflow: visible;
+    }
+
+    .formulario-container,
+    .relatorio-container{
+        padding: clamp(0.85rem, 1.5vw, 1rem);
+    }
+
+    .radio-grupo{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .btn{
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .container{
+        padding: clamp(0.75rem, 3vw, 1rem);
+    }
+
+    .pagina-principal h1{
+        font-size: clamp(1.4rem, 5vw, 1.9rem);
+    }
+
+    .tabela-comissoes th,
+    .tabela-comissoes td{
+        padding: clamp(0.7rem, 1vw, 0.8rem);
+    }
+}
+
+::-webkit-scrollbar{
+    width: 0.6rem;
+}
+
+::-webkit-scrollbar-track{
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 0.3rem;
+}
+
+::-webkit-scrollbar-thumb{
+    background: rgba(53, 182, 42, 0.75);
+    border-radius: 0.3rem;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background: rgba(53, 182, 42, 0.95);
+}

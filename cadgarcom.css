@@ -1,0 +1,125 @@
+*{
+    box-sizing:border-box;
+}
+html, body{
+    width:100%;
+    height:100%;
+    padding:0;
+    margin:0;
+}
+body{
+    background-image:url(FundoLogin.jpg);
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-position: center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height: 100vh;
+}
+
+
+.pagina1{
+    border-radius:8px;
+    background-color:rgba(0, 0, 0, 0.6);
+    flex-direction:column;
+    display:flex;
+    width: min(650px, 100%);
+    max-width: 650px;
+    height:auto;
+    padding: 30px 20px;
+    align-items:center;
+    justify-content:center;
+}
+input{
+    justify-self:center;
+    width: min(100%, 320px);
+    max-width: 100%;
+    height:30px;
+    transition: transform 0.3s ease;
+    border-radius:10px;
+    background-color: rgba(65, 64, 64, 0.667);
+    border: 1px solid rgb(116, 116, 116);
+    text-align: center;
+    color: white;
+}
+input:hover{
+    transform:scale(1.03);
+}
+input::placeholder{
+    color: white;
+    text-align:center;
+    font-size:12px;
+}
+#enviar{
+    align-self: start;
+    align-items:start;
+    color: rgb(255, 255, 255);
+    transition: 0.3s ease;
+    position: relative;
+    bottom: 80px;
+}
+#enviar:hover{
+    align-self:start;
+    align-items:start;
+    background-color: rgb(53, 182, 42);
+}
+
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px; /*Insere um espaçamento*/
+}
+h1{
+    margin:0;
+    color:white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+#nomecompleto, #datanascimento, #endereco{
+    display: flex;
+    position: relative;
+    right: 150px;
+    top: 30px;
+}
+#telefone, #cpf, .gescolaridade{
+    display: flex;
+    position: relative;
+    right: -140px;
+    top: -104px;
+}
+select, option{
+    justify-self:center;
+    width:270px;
+    height:30px;
+    transition: transform 0.3s ease;
+    border-radius:10px;
+    background-color: rgba(65, 64, 64, 0.667);
+    border: 1px solid rgb(116, 116, 116);
+    text-align: center;
+    color: white;
+}
+select::placeholder{
+    color: white;
+    text-align:center;
+    font-size:12px;
+}
+option::placeholder{
+    color: white;
+    text-align:center;
+    font-size:12px;
+}
+#efi, #efc, #emi, #emc, #esi, #esc{
+    justify-self:center;
+    width:250px;
+    height:30px;
+    transition: transform 0.3s ease;
+    border-radius:10px;
+    background-color: rgba(65, 64, 64, 0.667);
+    border: 1px solid rgb(116, 116, 116);
+    text-align: center;
+    color: white;
+}
+
+@media (max-width: 700px) {}

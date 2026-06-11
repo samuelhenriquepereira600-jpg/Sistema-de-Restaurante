@@ -1,0 +1,223 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url(FundoLogin.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #f1f1f1;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 16px;
+}
+
+.pagina {
+  width: 100%;
+  max-width: 960px;
+  background: rgba(15, 15, 15, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
+}
+
+.pagina.imprimir {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+h1,
+h2 {
+  margin: 0 0 18px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+p {
+  margin: 0 0 14px;
+  line-height: 1.6;
+}
+
+.form-relatorio {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  color: #ddd;
+  font-size: 0.95rem;
+}
+
+input[type="date"] {
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.08);
+  color: #f7f7f7;
+}
+
+.actions {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  background: #3d7aed;
+  color: #fff;
+  transition: background 0.25s ease;
+}
+
+button:hover {
+  background: #3363c8;
+}
+button[onclick="window.print()"] {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 18px;
+  font-size: 1rem;
+  background: #4caf50;
+  color: #fff;
+  transition: background 0.25s ease;
+}
+
+button[onclick="window.print()"]:hover {
+  background: #4caf50;
+}
+
+.btn-imprimir {
+  background: #4caf50;
+}
+
+.btn-imprimir:hover {
+  background: #3d8b3d;
+}
+
+.aviso,
+.impressao-instrucao {
+  padding: 16px 16px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.painel-abertas,
+.resultado {
+  margin-top: 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th,
+td {
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.10);
+  text-align: left;
+}
+
+th {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+tbody tr:nth-child(odd) {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+tfoot td {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.topo {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.voltar {
+  position: relative;
+  right: 20px;
+  color: #f0f0f0;
+  text-decoration: none;
+  font-size: 0.95rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: red;
+}
+
+.voltar:hover {
+  background: red;
+}
+.v {
+  color: #f0f0f0;
+  text-decoration: none;
+  font-size: 0.95rem;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: red;
+}
+
+.v:hover {
+  background: red;
+}
+
+@media (max-width: 740px) {
+  .form-relatorio {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}
+
+@media print {
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .container,
+  .pagina {
+    box-shadow: none;
+    border: none;
+    background: #fff;
+  }
+
+  .actions,
+  .voltar,
+  .aviso {
+    display: none;
+  }
+
+  table,
+  th,
+  td {
+    color: #000;
+    border-color: #aaa;
+  }
+}

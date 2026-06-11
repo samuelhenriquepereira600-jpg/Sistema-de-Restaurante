@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos Cadastrados - Ratatouille Restaurant</title>
+    <link rel="stylesheet" href="styleprodutoscd.css">
+</head>
+<body>
+    <div class="pagina1">
+            <form method="post" action="" autocomplete="off">
+                <h1>Cadastrar Produtos</h1>
+                <input type="text" id="nomeproduto" name="nomeproduto" placeholder="Nome do Produto" required>
+                <input type="text" id="tamanho" name="tamanho" placeholder="Tamanho" required>
+                <input type="number" id="opporcao" name="opporcao" placeholder="Porção" required>
+                <input type="number" id="valor" name="valor" placeholder="Valor" required>
+               <select id="categoria" name="categoria" required>
+                    <option value="" selected disabled>Categoria</option>
+                    <option id="massas" value="1">Massas</option>
+                    <option id="sobremesas" value="2">Sobremesas</option>
+                    <option id="bebeidas" value="3">Bebidas</option>
+                    <option id="refeicoes" value="4">Refeições</option>
+                </select>
+                <input type="submit" id="enviar" name="enviar" value="Salvar">
+            </form>
+        <h3 id="product">Produto: Hambúrguer</h3> 
+        <h3 id="size">Tamanho: M</h3> 
+        <h3 id="opportion">Porção: 12</h3> 
+        <h3 id="price">Valor: R$ 28,50</h3> 
+        <h3 id="category">Categoria: Massas</h3> 
+        <h3 id="product2">Produto: Ratatouille</h3> 
+        <h3 id="size2">Tamanho: P</h3> 
+        <h3 id="opportion2">Porção: 10</h3> 
+        <h3 id="price2">Valor: R$ 15,00</h3> 
+        <h3 id="category2">Categoria: Sobremesas</h3> 
+    <div id="ca"></div>
+    <div id="ce"></div>
+    </div>
+</body>
+</html>
